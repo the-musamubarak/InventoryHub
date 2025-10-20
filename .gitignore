@@ -1,0 +1,10 @@
+# Python virtual environments
+backend/venv/
+frontend/node_modules/
+
+# Byte-compiled files
+*.pyc
+__pycache__/
+
+# VS Code settings
+.vscode/
